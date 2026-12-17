@@ -11,8 +11,8 @@ int main(void)
 	{
 		cin>>a[i];
 	}
-	int now=1;//当前大小 
-	int l=1;//数量 
+	int now=1;//褰撳墠澶у皬
+	int l=1;//鏁伴噺
 	for(int i=1;i<n;i++)
 	{
 		if(a[i]==a[i-1]+1)
